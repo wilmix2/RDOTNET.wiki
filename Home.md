@@ -9,6 +9,9 @@ RDOTNET
 
 RDOTNET  is   for   remote  web application   which  is  invented   in  year  2017 by  wilmix jemin j in  C#  and  GDollar P.L.
 
+RDOTENT   consists   of   RCSHARP  compiler  to   compile  csharp   programs and it  RCSHARP  compiler  is
+
+designed  in C#.
 
 
 ADVANTAGES
